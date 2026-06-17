@@ -1,0 +1,92 @@
+.article-comments-dialog .MuiDialog-paper {
+  direction: rtl;
+  border-radius: 16px;
+  max-width: 640px;
+}
+
+.article-comments-dialog-title {
+  padding: 20px 24px 8px !important;
+  font-weight: 700 !important;
+  color: #0f172a !important;
+}
+
+.article-comments-dialog-content {
+  padding: 8px 24px 16px !important;
+}
+
+.article-comments-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.article-comment-card {
+  padding: 16px 18px;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  background: #f8fafc;
+}
+
+.article-comment-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.article-comment-avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #0f766e, #14b8a6);
+  color: #fff;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.article-comment-name {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.article-comment-date {
+  margin: 2px 0 0;
+  font-size: 12px;
+  color: #64748b;
+}
+
+.article-comment-text {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.8;
+  color: #334155;
+  text-align: right;
+}
+
+.article-comments-state {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 28px 16px;
+  text-align: center;
+  color: #64748b;
+}
+
+.article-comments-state strong {
+  color: #0f172a;
+  font-size: 16px;
+}
+
+.article-comments-state-error strong {
+  color: #b42318;
+}
+
+.article-comments-dialog-actions {
+  padding: 12px 24px 20px !important;
+  justify-content: flex-start !important;
+}

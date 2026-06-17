@@ -1,0 +1,36 @@
+body {
+  background-color: #e9eeeec0;
+  color: #00c2abc1;
+  font-size: 12px;
+}
+
+.login-page {
+  min-height: 100px;
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+  width: 300px;
+}
+
+.main-nav {
+  background-color: #a3fdd8;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+
+}
+
+.main-nav a {
+  padding: 10px;
+  color: #fff;
+  font-size: 16px;
+  text-decoration: none;
+}
+
+.main-nav a:hover,
+.main-nav a.active {
+  transition: all 0.3s;
+  background-color: #fff;
+  color: rgb(0, 0, 0)
+}
